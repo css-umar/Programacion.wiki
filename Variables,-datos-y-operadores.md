@@ -1,5 +1,4 @@
 
-
 # Variables
 
 Es el nombre de un objeto que está en la memoria de la computadora. El objeto puede ser de algún tipo de dato.
@@ -23,7 +22,7 @@ mi_variable = 20
 resp = "si"
 condición = False    
 ```
-Se pueden asignar valores a varias constantes en una sola línea
+Se pueden asignar valores a varias constantes en una sola línea.
 
 ```python
 x_int, y_float, z_complex, cadena = 5, 3.1416, 4.0+3.0j, "texto"
@@ -32,7 +31,7 @@ print(x_int, y_float, z_complex,cadena)
 ```
 (5, 3.1416, (4+3j), 'texto')
 ```
-También se le puede asignar un solo valor a múltiples variables
+También se le puede asignar un solo valor a múltiples variables.
 ```python
 x = y = z = 1.0
 print(x,y,z)
@@ -246,3 +245,71 @@ type(Dato)== int
 ```
 False
 ```
+### Operador !=
+Evalúa si los valores son distintos. Si los valores son iguales, devuelve el booleano False, en caso contrario True.
+
+```python
+4!=3,5!=6,7!=6.99, 6!=6
+```
+```
+(True, True, True, False)
+```
+```python
+"A1"!="A1", "A2"!="A1"
+```
+```
+(False, True)
+```
+### Operador <
+
+Evalúa si el valor del lado izquierdo es menor que el valor del lado derecho.
+
+```python
+1 < 2, 5 < 4, 10 < 9
+```
+```
+(True, False, False)
+```
+
+### Operador >
+Evalúa si el valor del lado izquierdo es mayor que el valor del lado derecho.
+
+```python
+1 > 2, 5 > 4, 10 > 9
+```
+```
+(False, True, True)
+```
+### Operador <=
+Evalúa si el valor del lado izquierdo es menor o igual que el valor del lado derecho.
+
+```python
+1 <= 2, 2 <= 2, 10 <= 9
+```
+```
+(True, True, False)
+```
+
+### Operador >=
+Evalúa si el valor del lado izquierdo es mayor o igual que el valor del lado derecho.
+
+```python
+1 >= 2, 2 >= 2, 10 >= 9
+```
+```
+(False, True, True)
+```
+
+## Operadores aritméticos
+Siempre hay que colocar un espacio en blanco, antes y después de un operador.
+
+|Símbolo|Significado|
+|---|---|
+|+ |Suma|
+|-|Resta|
+|-|Negativo(negación)|
+|*|Multiplicación|
+|**|Exponente|
+|/|División|
+|//|División entera|
+|%|Módulo|
