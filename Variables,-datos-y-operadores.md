@@ -303,6 +303,8 @@ Evalúa si el valor del lado izquierdo es mayor o igual que el valor del lado de
 ## Operadores aritméticos
 Siempre hay que colocar un espacio en blanco, antes y después de un operador.
 
+<center>
+
 |Símbolo|Significado|
 |---|---|
 |+ |Suma|
@@ -313,3 +315,5 @@ Siempre hay que colocar un espacio en blanco, antes y después de un operador.
 |/|División|
 |//|División entera|
 |%|Módulo|
+
+</center>
