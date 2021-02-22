@@ -103,7 +103,7 @@ type(real), type(otro_real), type (otro real2)
 ```
 (float, float, float)
 ```
-Las constantes $\pi$ y $\e$ son del tipo float
+Las constantes $\pi$ y $e$ son del tipo float
 
 ```python
 import numpy as np
