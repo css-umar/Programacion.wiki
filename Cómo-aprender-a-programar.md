@@ -1,6 +1,4 @@
-# Cómo aprender a programar: Un método de cinco
-
-# pasos
+# Cómo aprender a programar: Un método de cinco pasos
 
 ### Cristóbal Santos Santos
 
@@ -13,83 +11,43 @@ Ley de Weiler
 ```
 ## 1. Introducción
 
-En los últimos años el papel de la programación en la vida profesional de un ingeniero se
-ha vuelto muy importante porque la complejidad y diversidad de los problemas a los que se
-enfrenta es amplia. Imagínese todos los cálculos que se tuvieron que hacer para diseñar la
-presa de las tres gargantas en China; o simplemente, toda la información que se tuvo que
-analizar para que el Dr. López-Gatell todos los días a las 7:00 p.m informara el estado de
-la pandemia por COVID-19. Detrás de estos logros seguramente hubo profesionistas que
-tuvieron que usar sus habilidades de programación para poder sacar avante estas actividades.
+En los últimos años el papel de la programación en la vida profesional de un ingeniero se ha vuelto muy importante porque la complejidad y diversidad de los problemas a los que se enfrenta es amplia. Imagínese todos los cálculos que se tuvieron que hacer para diseñar la presa de las tres gargantas en China; o simplemente, toda la información que se tuvo que analizar para que el Dr. López-Gatell todos los días a las 7:00 p.m informara el estado de
+la pandemia por COVID-19. Detrás de estos logros seguramente hubo profesionistas que tuvieron que usar sus habilidades de programación para poder sacar avante estas actividades.
 
-Saber programar permite agilizar tareas repetitivas, analizar datos (inspeccionar, limpiar y
-transformar) con el objetivo de resaltar información útil, resolver problemas que implican
-muchas operaciones, o bien, que contengan bastantes datos.
+Saber programar permite agilizar tareas repetitivas, analizar datos (inspeccionar, limpiar y transformar) con el objetivo de resaltar información útil, resolver problemas que implican muchas operaciones, o bien, que contengan bastantes datos.
 
+Indudablemente programar es una habilidad que todo profesionista requiere para realizar eficientemente sus labores; sin embargo, programar a muchos puede resultar una actividad difícil, pero ¿cuál es el motivo? Un error común es no tener una metodología apropiada para programar; otra causa, y posiblemente una consecuencia de la anterior, es pasar directamente a la computadora y empezar a escribir código sin entender el problema.
 
-Indudablemente programar es una habilidad que todo profesionista requiere para realizar
-eficientemente sus labores; sin embargo, programar a muchos puede resultar una actividad
-difícil, pero ¿cuál es el motivo? Un error común es no tener una metodología apropiada para
-programar; otra causa, y posiblemente una consecuencia de la anterior, es pasar directamente
-a la computadora y empezar a escribir código sin entender el problema.
-
-Comprender cómo cerrar la brecha entre cierta información inicial y la información deseada
-es importante, no solo para programar, sino para resolver cualquier otro problema.
+Comprender cómo cerrar la brecha entre cierta información inicial y la información deseada es importante, no solo para programar, sino para resolver cualquier otro problema.
 
 ## 2. ¿Cómo podemos aprender a programar?
 
-Para aprender a programar se debe estar consciente que esta actividad consta, fundamental-
-mente, de las siguientes fases: i) entender el problema; ii) construir o implementar un algo-
-ritmo para resolver el problema; iii) traducir el algoritmo a un lenguaje de programación de
-computadora, para que ésta ejecute las instrucciones.
+Para aprender a programar se debe estar consciente que esta actividad consta, fundamentalmente, de las siguientes fases: i) entender el problema; ii) construir o implementar un algoritmo para resolver el problema; iii) traducir el algoritmo a un lenguaje de programación de computadora, para que ésta ejecute las instrucciones.
 
-Es preciso recalcar que no se le puede dar indicaciones a la computadora, sin tener claros los
-pasos a seguir para resolver el problema. Por lo tanto, para programar, primero es necesario
-entender el problema para generar las ideas que permitan construir o implementar el algo-
-ritmo adecuado. Afortunadamente, el ser humano en su día a día implementa o construye
-algoritmos, sólo que por la cotidianidad no es consciente de ello.
+Es preciso recalcar que no se le puede dar indicaciones a la computadora, sin tener claros los pasos a seguir para resolver el problema. Por lo tanto, para programar, primero es necesario entender el problema para generar las ideas que permitan construir o implementar el algoritmo adecuado. Afortunadamente, el ser humano en su día a día implementa o construye algoritmos, sólo que por la cotidianidad no es consciente de ello.
 
-En este escrito se propone un método para abordar las fases i) y ii) de una forma estructu-
-rada, y así poder implementar o construir un algoritmo que permita resolver un problema
-de la vida profesional. Pero antes, se analizará la similitud que existe entre resolver un pro-
-blema de la vida cotidiana (algoritmos cotidianos) y uno de la vida profesional (algoritmo
-computacional).
+En este escrito se propone un método para abordar las fases i) y ii) de una forma estructurada, y así poder implementar o construir un algoritmo que permita resolver un problema de la vida profesional. Pero antes, se analizará la similitud que existe entre resolver un problema de la vida cotidiana (algoritmos cotidianos) y uno de la vida profesional (algoritmo computacional).
 
 
 ### 2.1. Algoritmos informales
 
-El ser humano sin darse cuenta, a diario aplica algoritmos informales[2] que le ayudan a
-resolver un problema, por ejemplo, cuando abre la puerta de su cuarto, o bien, cuando se
-lava las manos, o simplemente cuando prepara café. No presta atención a los detalles (pasos)
-al realizar estas actividades porque le son cotidianas; sin embargo, cuando se enfrenta a un
-nuevo problema, tiene que construir o implementar el algoritmo que lo resuelve, por ejemplo,
-aprender a manejar; para lograrlo, generalmente crea una secuencia, selección y repetición de
-acciones, resultado de aplicar una heurística basada en el uso del sentido común, experiencias
-con problemas similares, o simplemente por ensayo y error.
+El ser humano sin darse cuenta, a diario aplica algoritmos informales[2] que le ayudan a resolver un problema, por ejemplo, cuando abre la puerta de su cuarto, o bien, cuando se lava las manos, o simplemente cuando prepara café. No presta atención a los detalles (pasos) al realizar estas actividades porque le son cotidianas; sin embargo, cuando se enfrenta a un nuevo problema, tiene que construir o implementar el algoritmo que lo resuelve, por ejemplo, aprender a manejar; para lograrlo, generalmente crea una secuencia, selección y repetición de acciones, resultado de aplicar una heurística basada en el uso del sentido común, experiencias con problemas similares, o simplemente por ensayo y error.
 
-Lasecuencia,selecciónyrepeticiónde acciones se logra gracias a que el pensamiento hu-
-mano se mueve en estas tres estructuras básicas.
+La secuencia, selección y repetición de acciones se logra gracias a que el pensamiento humano se mueve en estas tres estructuras básicas.
 
-La primer estructura la desarrolla cuando proyecta alguna actividad, por ejemplo, la secuencia
-(orden) de acciones para cuando planea preparar café pueden ser:
+La primer estructura la desarrolla cuando proyecta alguna actividad, por ejemplo, la secuencia (orden) de acciones para cuando planea preparar café pueden ser:
 
 1. Llenar la cafetera con agua.
 2. Colocar seis cucharadas soperas de café en el filtro de la cafetera.
 3. Encender la cafetera.
 
-La segunda estructura (selección) la desarrolla cuando debe tomar una decisión, por ejemplo,
-cuando tiene que escoger entre café solo, con leche entera, deslactosada o light. La última
-estructura es la de ciclos de acciones, y posibilita tomar café todos los días a las 8:30 a.m, es
-decir, ayuda repetir una o varias acciones una cantidad repetida de veces.
+La segunda estructura (selección) la desarrolla cuando debe tomar una decisión, por ejemplo, cuando tiene que escoger entre café solo, con leche entera, deslactosada o light. La última estructura es la de ciclos de acciones, y posibilita tomar café todos los días a las 8:30 a.m, es decir, ayuda repetir una o varias acciones una cantidad repetida de veces.
 
-Las estructuras mencionadas en el párrafo anterior se pueden expresar en forma de pseudo-
-código (Ver Pseudocódigo 2 y 3), el cual permiten escribir de una forma estructurada las
+Las estructuras mencionadas en el párrafo anterior se pueden expresar en forma de pseudocódigo (Ver Pseudocódigo 2 y 3), el cual permiten escribir de una forma estructurada las acciones de los algoritmos.
 
+En el pseudocódigo 1 se presenta un ejemplo de cómo se pueden aplicar las estructuras básicas para generar un algoritmo que permita tomar café.
 
-acciones de los algoritmos.
-
-En el pseudocódigo 1 se presenta un ejemplo de cómo se pueden aplicar las estructuras bási-
-cas para generar un algoritmo que permita tomar café.
-
+```
 El símbolo de numeral (#) indica que es un comentario que ayuda a entender el algoritmo.
 Algoritmo para tomar café # Este es el nombre del algoritmo.
 # Se coloca la palabra Inicio para indicar el inicio del algoritmo.
@@ -118,16 +76,10 @@ Fin Mientras
 # Aquí finaliza la estructura de ciclo de acciones Mientras.
 Fin
 # Se coloca la palabra Fin para indicar el fin del algoritmo.
-
-```
 Pseudocodigo 1: Algoritmo para tomar café
 ```
-Como se puede ver, por muy trivial que sea la actividad ¡A diario se está implementando
-o construyendo algoritmos informales! ¿Qué significa esto? Pues que continuamente el ser
-humano está añadiendo instrucciones (programando) a su cerebro, o bien, que utiliza instruc-
 
-
-ciones (programas) previamente añadidas para resolver problemas.
+Como se puede ver, por muy trivial que sea la actividad ¡A diario se está implementando o construyendo algoritmos informales! ¿Qué significa esto? Pues que continuamente el ser humano está añadiendo instrucciones (programando) a su cerebro, o bien, que utiliza instrucciones (programas) previamente añadidas para resolver problemas.
 
 ```
 Si <condición> Entonces
@@ -143,20 +95,11 @@ Pseudocodigo 3: Estructura de repetición en forma de sentencia.
 ```
 ### 2.2. Algoritmos computacionales
 
-Un algoritmo computacional utiliza las mismas estructuras básicas (secuencia, selección y re-
-petición) que los informales, sin embargo, los problemas de la vida profesional son más com-
-plejos, porque para construir un algoritmo que pueda ser programado en una computadora,
-se requiere emplear un conjunto de conocimientos técnicos (física, matemáticas, estadística,
-etc.) y un análisis profundo para estructurar las acciones que permiten resolver el proble-
-ma. Por lo tanto, es necesario una heurística más organizada que la utilizada para construir
-algoritmos informales.
+Un algoritmo computacional utiliza las mismas estructuras básicas (secuencia, selección y re petición) que los informales, sin embargo, los problemas de la vida profesional son más complejos, porque para construir un algoritmo que pueda ser programado en una computadora,se requiere emplear un conjunto de conocimientos técnicos (física, matemáticas, estadística, etc.) y un análisis profundo para estructurar las acciones que permiten resolver el problema. Por lo tanto, es necesario una heurística más organizada que la utilizada para construir algoritmos informales.
 
 ### 2.3. Método de los cinco pasos
 
-Como se comentó anteriormente, el objetivo de este escrito es presentar una estrategia que
-ayude en la fase de análisis del problema, y de construcción o implementación de un algorit-
-mo. El método a seguir es el propuesto por Fogler y LeBlanc[4], éste consta de cinco pasos
-para resolver un problema genérico.
+Como se comentó anteriormente, el objetivo de este escrito es presentar una estrategia que ayude en la fase de análisis del problema, y de construcción o implementación de un algoritmo. El método a seguir es el propuesto por Fogler y LeBlanc[4], éste consta de cinco pasos para resolver un problema genérico.
 
 
 ```
@@ -173,30 +116,11 @@ Fase I: Entender el problema.
 Fase II: Construcción o implementación
 de un algoritmo.
 ```
-Para entender el problema (Fase I), primero hay que definirlo (Paso 1de Flogler y Leblanc),
-es decir, saber en qué consiste el problema, con qué información se cuenta, qué información
-hace falta, qué restricciones presenta, identificar qué resultados se desean obtener, examinar
-si existen problemas similares.
+Para entender el problema (Fase I), primero hay que definirlo (Paso 1de Flogler y Leblanc), es decir, saber en qué consiste el problema, con qué información se cuenta, qué información hace falta, qué restricciones presenta, identificar qué resultados se desean obtener, examinar si existen problemas similares.
 
-El objetivo de laFase IIes obtener un algoritmo, es por ello que, entre más entendible quede
-el objetivo del problema, y más información se obtenga en la etapa anterior (Paso 1), hay más
-posibilidades de formular posibles soluciones (Paso 2) que permitan alcanzar el objetivo. El
-Paso 3consiste en seleccionar la mejor opción entre las posibles soluciones, para ello, se
-deben examinar los tiempos, conocimientos técnicos disponibles, infraestructura necesaria
-para llevar a cabo cada solución. En elPaso 4se lleva a cabo la planeación; aquí es donde
-se desarrolla la secuencia de pasos, de cómo se implementa la solución seleccionada. Se
-puede hacer uso de diagramas de flujo, o pseudocódigo para su representación. Para verificar
-la solución seleccionada (Paso 5) se puede hacer uso de pruebas de escritorio, las cuales
-consisten en seguir las instrucciones e ir generando tablas de datos con las variables que tiene
-el algoritmo. Esto permite detectar errores y omisiones.
+El objetivo de laFase IIes obtener un algoritmo, es por ello que, entre más entendible quede el objetivo del problema, y más información se obtenga en la etapa anterior (Paso 1), hay más posibilidades de formular posibles soluciones (Paso 2) que permitan alcanzar el objetivo. El Paso 3consiste en seleccionar la mejor opción entre las posibles soluciones, para ello, se deben examinar los tiempos, conocimientos técnicos disponibles, infraestructura necesaria para llevar a cabo cada solución. En elPaso 4se lleva a cabo la planeación; aquí es donde se desarrolla la secuencia de pasos, de cómo se implementa la solución seleccionada. Se puede hacer uso de diagramas de flujo, o pseudocódigo para su representación. Para verificar la solución seleccionada (Paso 5) se puede hacer uso de pruebas de escritorio, las cuales consisten en seguir las instrucciones e ir generando tablas de datos con las variables que tiene el algoritmo. Esto permite detectar errores y omisiones.
 
-Si la solución evaluada no es aceptable, entonces regresamos alPaso 2y seleccionamos
-otra de lista. Por el contrario, si la solución es correcta, entonces se tiene un algoritmo, no
-obstante, seguramente más de una solución propuesta arrojará resultados satisfactorios; y por
-lo tanto, algoritmos diferentes. Encontrar el algoritmo óptimo está fuera del alcance de este
-
-
-documento.
+Si la solución evaluada no es aceptable, entonces regresamos al Paso 2 y seleccionamos otra de lista. Por el contrario, si la solución es correcta, entonces se tiene un algoritmo, no obstante, seguramente más de una solución propuesta arrojará resultados satisfactorios; y por lo tanto, algoritmos diferentes. Encontrar el algoritmo óptimo está fuera del alcance de este documento.
 
 A continuación se presenta un ejemplo sencillo para aplicar los cinco pasos^1.
 
