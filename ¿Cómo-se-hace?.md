@@ -58,7 +58,7 @@ type = 1(listas decimales), a(listas alfabéticas en minúsculas), A(listas alfa
 
 $$\mathrm{H_2O\rightleftarrows H_2 + \frac{1}{2}O_2}$$
 
-$$\mathrm{CH_4 + 2\,O_2\rightarrow CO_2 + 2\,H_2O}$$
+$$\mathrm{CH_4 + 2O_2\rightarrow CO_2 + 2H_2O}$$
 
 # Tablas en html
 
