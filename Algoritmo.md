@@ -7,7 +7,9 @@ Es un método general de resolución, que consiste en un **_conjunto ordenado y 
 
 ## Ejemplo: algoritmo de la solución general de ecuaciones de segundo grado $Ax^2+Bx+C=0$
 
-Para una ecuación cuadrática con coeficientes reales existen siempre dos soluciones, no necesariamente distintas, llamadas raíces, que pueden ser reales o complejas. Fórmula general para la obtención de raíces:
+Para una ecuación cuadrática con coeficientes reales existen siempre dos soluciones, no necesariamente distintas, llamadas raíces, que pueden ser reales o complejas. 
+
+Fórmula general para la obtención de raíces:
 
 $$x=\dfrac{-B\pm\sqrt{B^2-4\,A\,C}}{2\,A}  $$
 
@@ -34,7 +36,7 @@ FinAlgoritmo
 ```
 ### Diagrama de flujo
 
-![](https://github.com/css-umar/Programaci-n/blob/master/AlgoritmoChicahrronera.png)
+![](https://github.com/css-umar/Programacion/blob/master/images/AlgoritmoChicahrronera.png)
 
 
 ### Código python
