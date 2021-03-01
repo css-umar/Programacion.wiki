@@ -68,8 +68,7 @@ else:
 
 ### Ejemplo de la estructura: if elif else
 
-![AlgoritmoAlumno.png](attachment:AlgoritmoAlumno.png)
-
+![](https://github.com/css-umar/Programacion/blob/master/images/AlgoritmoAlumno.png)
 
 ```python
 """
