@@ -102,7 +102,7 @@ else:
 
 ```
 
-![AlgoritmoSupermercado.png](attachment:AlgoritmoSupermercado.png)
+![](https://github.com/css-umar/Programacion/blob/master/images/AlgoritmoAlumno.png)
 
 ### Ejemplo de la estructura: if 
 
@@ -140,4 +140,4 @@ if promedio > 8.5:
     Exento
     
 
-![AlgoritmoExento.png](attachment:AlgoritmoExento.png)
+![](https://github.com/css-umar/Programacion/blob/master/images/AlgoritmoExento.png)
