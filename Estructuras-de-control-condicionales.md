@@ -101,7 +101,7 @@ else:
 
 ```
 
-![](https://github.com/css-umar/Programacion/blob/master/images/AlgoritmoAlumno.png)
+![](https://github.com/css-umar/Programacion/blob/master/images/AlgoritmoSupermercado.png)
 
 ### Ejemplo de la estructura: if 
 
