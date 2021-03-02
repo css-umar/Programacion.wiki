@@ -249,8 +249,10 @@ Ley 90/
 
 
 <table class="egt">
-  <tr><td>Tiempo $t(s)$</td> <td>$15$</td><td>20</td><td>22</td></tr>
-  <tr><td>Velocidad $v(m/s)$</td><td>365</td><td>520</td><td>600</td></tr>
+  <caption>Tabla 2: Paso para implementar la Solución 2.</caption>
+  <tr><td>Paso 1</td><td>Evaluar $f(x)=x^2$ en cada uno de los elementos del intervalo $-5\leq x \leq 5$.</td></tr>
+  <tr><td>Paso 2</td><td>Ordenar de menor a mayor el valor que tomó $f(x)=x^2$ en el Paso 1. </td></tr>
+  <tr><td>Paso 3</td><td>Seleccionar el menor valor como el mínimo de la función. </td></tr>
 </table>
 
 ```
