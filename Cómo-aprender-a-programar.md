@@ -249,26 +249,22 @@ Ley 90/
 
 
 <table class="egt">
-  <caption>Tabla 2: Paso para implementar la Solución 2.</caption>
+  <caption>Tabla 2: Paso para implementar la Solución 1.</caption>
   <tr><td>Paso 1</td><td>Evaluar $f(x)=x^2$ en cada uno de los elementos del intervalo $-5\leq x \leq 5$.</td></tr>
   <tr><td>Paso 2</td><td>Ordenar de menor a mayor el valor que tomó $f(x)=x^2$ en el Paso 1. </td></tr>
   <tr><td>Paso 3</td><td>Seleccionar el menor valor como el mínimo de la función. </td></tr>
 </table>
 
-```
-Tabla 2: Pasos para implementar laSolución 1.
-Paso 1: Evaluarf(x) =x^2 en cada uno de los elementos del intervalo− 5 ≤x≤ 5.
-Paso 2: Ordenar de menor a mayor el valor que tomóf(x) =x^2 en elPaso 1.
-Paso 3: Seleccionar el menor valor como el mínimo de la función.
-```
+<table class="egt">
+  <caption>Tabla 3: Paso para implementar la Solución 2.</caption>
+  <tr><td>Paso 1</td><td>Calcular $x_v = -b/2a$.</td></tr>
+  <tr><td>Paso 2</td><td>Evaluar $f(x_v)$. </td></tr>
+  <tr><td>Paso 3</td><td>Si $a>0$ la función tiene un mínimo en $x_v$</td></tr>
+  <tr><td>Paso 4</td><td>Si $a<0$ la función tiene un máximo en $x_v$</td></tr>
+</table>
 
-```
-Tabla 3: Pasos para implementar laSolución 2.
-Paso 1: Calcularxv=− 2 ba.
-Paso 2: Evaluarf(xv).
-Paso 3: Sia > 0 la función tiene un mínimo enxv.
-Paso 4: Sia < 0 la función tiene un máximo enxv.
-```
+
+
 ```
 Tabla 4: Pasos para implementar laSolución 3.
 Paso 1: Hallar la primera derivada def(x).
