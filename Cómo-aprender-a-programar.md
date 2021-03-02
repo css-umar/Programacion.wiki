@@ -263,18 +263,17 @@ Ley 90/
   <tr><td>Paso 4</td><td>Si $a<0$ la función tiene un máximo en $x_v$</td></tr>
 </table>
 
+<table class="egt">
+  <caption>Tabla 4: Paso para implementar la Solución 3.</caption>
+  <tr><td>Paso 1</td><td>Hallar la primera derivada de $f(x)$.</td></tr>
+  <tr><td>Paso 2</td><td>Hallar la segundaa derivada de $f(x)$.</td></tr>
+  <tr><td>Paso 3</td><td>Hacer $f^'(x)=0$</td></tr>
+  <tr><td>Paso 4</td><td>Resolver para la variable independiente $x$</td></tr>
+  <tr><td>Paso 5</td><td>Evaluar $f^{''}(x)$ en las raíces obtenidas en el Paso 4.</td></tr>
+  <tr><td>(a):</td><td>Si $f^{''}(x)>0$ la función tienen un mínimo en $m(x_i,f(x_i))$</td></tr>
+  <tr><td>(b):</td><td>Si $f^{''}(x)<0$ la función tienen un máximo en $M(x_i,f(x_i))$</td></tr>
+</table>
 
-
-```
-Tabla 4: Pasos para implementar laSolución 3.
-Paso 1: Hallar la primera derivada def(x).
-Paso 2: Hallar la segunda derivada def(x).
-Paso 3: Hacerf′(x) = 0.
-Paso 4: Resolver para la variable independiente,x.
-Paso 5: Evaluarf′′(x)en las raíces obtenidas en el Paso 4.
-(a): Sif′′(x)> 0 función tiene un mínimo enm(xi, f(xi)).
-(b): Sif′′(x)< 0 función tiene un máximoM(xi, f(xi)).
-```
 ```
 Tabla 5: Pasos para implementar laSolución 4.
 ```
