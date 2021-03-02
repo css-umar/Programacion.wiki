@@ -87,12 +87,15 @@ Acciones
 Si No
 Acciones
 Fin Si
-Pseudocodigo 2: Estructura de selección en forma de sentencia.
+PSEUDOCÓDIGO 2: Estructura de selección en forma de sentencia.
+```
+
+```
 Mientras <condición> Hacer
 Acciones
 Fin Mientras
-Pseudocodigo 3: Estructura de repetición en forma de sentencia.
-```
+PSEUDOCÓDIGO 3: Estructura de repetición en forma de sentencia.
+``` 
 ### 2.2. Algoritmos computacionales
 
 Un algoritmo computacional utiliza las mismas estructuras básicas (secuencia, selección y re petición) que los informales, sin embargo, los problemas de la vida profesional son más complejos, porque para construir un algoritmo que pueda ser programado en una computadora,se requiere emplear un conjunto de conocimientos técnicos (física, matemáticas, estadística, etc.) y un análisis profundo para estructurar las acciones que permiten resolver el problema. Por lo tanto, es necesario una heurística más organizada que la utilizada para construir algoritmos informales.
@@ -102,49 +105,35 @@ Un algoritmo computacional utiliza las mismas estructuras básicas (secuencia, s
 Como se comentó anteriormente, el objetivo de este escrito es presentar una estrategia que ayude en la fase de análisis del problema, y de construcción o implementación de un algoritmo. El método a seguir es el propuesto por Fogler y LeBlanc[4], éste consta de cinco pasos para resolver un problema genérico.
 
 
-```
-Paso 1: Definir el problema.
-Paso 2: Generar posibles soluciones.
-Paso 3: Decidir el curso de acción.
-Paso 4: Implementar la solución.
-Paso 5: Evaluar la solución.
-```
-```
-Fase I: Entender el problema.
-```
-```
-Fase II: Construcción o implementación
-de un algoritmo.
-```
-Para entender el problema (Fase I), primero hay que definirlo (Paso 1de Flogler y Leblanc), es decir, saber en qué consiste el problema, con qué información se cuenta, qué información hace falta, qué restricciones presenta, identificar qué resultados se desean obtener, examinar si existen problemas similares.
+**Paso 1**: Definir el problema.
+**Paso 2**: Generar posibles soluciones.
+**Paso 3**: Decidir el curso de acción.
+**Paso 4**: Implementar la solución.
+**Paso 5**: Evaluar la solución.
 
-El objetivo de laFase IIes obtener un algoritmo, es por ello que, entre más entendible quede el objetivo del problema, y más información se obtenga en la etapa anterior (Paso 1), hay más posibilidades de formular posibles soluciones (Paso 2) que permitan alcanzar el objetivo. El Paso 3consiste en seleccionar la mejor opción entre las posibles soluciones, para ello, se deben examinar los tiempos, conocimientos técnicos disponibles, infraestructura necesaria para llevar a cabo cada solución. En elPaso 4se lleva a cabo la planeación; aquí es donde se desarrolla la secuencia de pasos, de cómo se implementa la solución seleccionada. Se puede hacer uso de diagramas de flujo, o pseudocódigo para su representación. Para verificar la solución seleccionada (Paso 5) se puede hacer uso de pruebas de escritorio, las cuales consisten en seguir las instrucciones e ir generando tablas de datos con las variables que tiene el algoritmo. Esto permite detectar errores y omisiones.
+Para entender el problema (**Fase I**), primero hay que definirlo (**Paso 1** de Flogler y Leblanc), es decir, saber en qué consiste el problema, con qué información se cuenta, qué información hace falta, qué restricciones presenta, identificar qué resultados se desean obtener, examinar si existen problemas similares.
 
-Si la solución evaluada no es aceptable, entonces regresamos al Paso 2 y seleccionamos otra de lista. Por el contrario, si la solución es correcta, entonces se tiene un algoritmo, no obstante, seguramente más de una solución propuesta arrojará resultados satisfactorios; y por lo tanto, algoritmos diferentes. Encontrar el algoritmo óptimo está fuera del alcance de este documento.
+El objetivo de la **Fase II* es obtener un algoritmo, es por ello que, entre más entendible quede el objetivo del problema, y más información se obtenga en la etapa anterior (**Paso 1**), hay más posibilidades de formular posibles soluciones (**Paso 2**) que permitan alcanzar el objetivo. El **Paso 3** consiste en seleccionar la mejor opción entre las posibles soluciones, para ello, se deben examinar los tiempos, conocimientos técnicos disponibles, infraestructura necesaria para llevar a cabo cada solución. En el **Paso 4** se lleva a cabo la planeación; aquí es donde se desarrolla la secuencia de pasos, de cómo se implementa la solución seleccionada. Se puede hacer uso de diagramas de flujo, o pseudocódigo para su representación. Para verificar la solución seleccionada (**Paso 5**) se puede hacer uso de pruebas de escritorio, las cuales consisten en seguir las instrucciones e ir generando tablas de datos con las variables que tiene el algoritmo. Esto permite detectar errores y omisiones.
+
+Si la solución evaluada no es aceptable, entonces regresamos al **Paso 2** y seleccionamos otra de la lista. Por el contrario, si la solución es correcta, entonces se tiene un algoritmo, no obstante, seguramente más de una solución propuesta arrojará resultados satisfactorios; y por lo tanto, algoritmos diferentes. Encontrar el algoritmo óptimo está fuera del alcance de este documento.
 
 A continuación se presenta un ejemplo sencillo para aplicar los cinco pasos^1.
 
-Se desea encontrar el mínimo de la funciónf(x) =x^2 para cuando− 5 ≤x≤ 5.
+Se desea encontrar el mínimo de la función $f(x) =x^2$ para cuando $− 5 \leq x \leq 5$.
 
-Paso 1: Definir el problema a resolver
+**Paso 1:** Definir el problema a resolver
 
-Para definir cuál es la situación actual y poder visualizar el objetivo del problema (estado
-final), en este paso se tiene que:
+Para definir cuál es la situación actual y poder visualizar el objetivo del problema (estado final), en este paso se tiene que:
 
-1. Analizar la información proporcionada: se sabe que la función es del tipo cuadrática
-    (ax^2 +bx+c= 0)cona= 1, bycigual con cero. Su gráfica es una parábola que abre
-    hacia arriba porquea > 0 , además para funciones del tipof(x) =ax^2 el vértice está
-    en el origen.
-2. Restricciones: la búsqueda del mínimo de la función se restringe al intervalo− 5 ≤
-    x≤ 5.
-3. Buscar información complementaria. Por ejemplo:
-    Conceptos relevantes.
-       - Mínimo: Valor más pequeño que acepta o puede tomar una variable[1].
-       - Vértice de una parábola: es el punto más bajo o más alto en una parábola.
-    Algoritmos: Verificar si ya existen algoritmos para resolver problemas de este
-    tipo.
-       - Aplicar el teorema sobre el valor máximo o mínimo de una función cuadrá-
-          tica[3].
+> 1. Analizar la información proporcionada: se sabe que la función es del tipo cuadrática $(ax^2 +bx+c= 0)$ con $a= 1$, $b$ y $c$ igual con cero. Su gráfica es una parábola que abre hacia arriba porque $a \geq 0$, además para funciones del tipo $f(x) =ax^2$ el vértice está en el origen.
+
+> 2. Restricciones: la búsqueda del mínimo de la función se restringe al intervalo$− 5 \leq x \leq 5$.
+> 3. Buscar información complementaria. Por ejemplo:
+>> + Conceptos relevantes.
+>>> + Mínimo: Valor más pequeño que acepta o puede tomar una variable[1].
+>>> + Vértice de una parábola: es el punto más bajo o más alto en una parábola.
+>> + Algoritmos: Verificar si ya existen algoritmos para resolver problemas de este tipo.
+>>> + Aplicar el teorema sobre el valor máximo o mínimo de una función cuadrática[3].
 
 (^1) Aquí se están simplificando cada uno de los pasos. Para mayor detalle de las acciones y técnicas que invo-
 lucra cada paso se recomienda consultar H.S. Fogler y S.E. LeBlanc, Strategies for Creative Problem Solving,
