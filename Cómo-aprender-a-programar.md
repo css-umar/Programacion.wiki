@@ -234,10 +234,10 @@ Ley 90/
 ## 4. Anexo: Tablas
 
 <table class="egt">
-  <caption>Título de la tabla</caption>
-  <tr><th scope="col">Cabecera 1</th><th>Cabecera 2</th><th>Cabecera 3</th><th>Cabecera 4</th></tr>
-  <tr><th>Celda 1,1</th><td>Celda 1,2</td><td>Celda 1,3</td><td>Celda 1,4</td></tr>
-  <tr><th>Celda 2,1</th><td>Celda 2,2</td><td>Celda 2,3</td><td>Celda 2,4</td></tr>
+  <caption>Tabla 1: Prueba de escritorio para la Solución 2</caption>
+  <tr><th scope="col">Instrucción</th><th>Condición</th><th>a</th><th>b</th><th>$x_v$</th><th>$f(x_v)$</th><th>Pantalla</th></tr>
+  <tr><th>Leer a</th><td> </td><td>1</td><td> </td><td> </td><td> </td><td> </td></tr>
+
 </table>
 
 ```
