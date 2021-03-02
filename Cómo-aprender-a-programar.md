@@ -140,47 +140,30 @@ lucra cada paso se recomienda consultar H.S. Fogler y S.E. LeBlanc, Strategies f
 Prentice-Hall, Englewood Cliffs, NJ, 1994
 
 
-¿Cuál es el objetivo?Es importante que el objetivo del problema quede exento de ambigüe-
-dades.
+**¿Cuál es el objetivo?** Es importante que el objetivo del problema quede exento de ambigüedades.
 
-El objetivo es encontrar el valor mínimo que toma en específico la función cuadráticaf(x) =
-x^2 en el intervalo− 5 ≤x≤ 5.
+El objetivo es encontrar el valor mínimo que toma en específico la función cuadrática $f(x)= x^2$ en el intervalo $− 5 \leq x \leq 5$.
 
-Paso 2: Generar posibles soluciones
+**Paso 2**: Generar posibles soluciones
 
-Las ideas van a depender, tanto del conocimiento técnico del programador, como de la in-
-formación recabada en elPaso 1. Se pueden plantear cuatro posibles soluciones, aunque
-seguramente existan más:
+Las ideas van a depender, tanto del conocimiento técnico del programador, como de la in formación recabada en el **Paso 1**. Se pueden plantear cuatro posibles soluciones, aunque seguramente existan más:
 
-```
-Solución 1: Encontrar el valor mínimo por comparación de los valores que toma la
-función en el intervalo− 5 ≤x≤ 5.
-Solución 2: Aplicar el teorema sobre el valor máximo o mínimo de una función cua-
-drática:
-Sif(x) =ax^2 +bx+c, dondea 6 = 0, entoncesf(−b/ 2 a)es
-```
-```
-el valor máximo defsia < 0
-el valor mínimo defsia > 0
-```
-```
-Solución 3: Aplicar los conceptos de cálculo diferencial (cálculo de extremos locales)
-para encontrar el mínimo de la función.
-Solución 4: Se sabe que para funciones del tipof(x) =ax^2 el vértice (punto más alto
-o más bajo de una parábola) está en el origen.
-```
-Paso 3: Decidir el curso de acción
+> **Solución 1**: Encontrar el valor mínimo por comparación de los valores que toma la función en el intervalo $− 5 \leq x \leq 5$.
 
+> **Solución 2**: Aplicar el teorema sobre el valor máximo o mínimo de una función cuadrática:
 
-Si se elige laSolución 1, 2o 4 existe la posibilidad de que esa solución sólo sea válida para
-ese problema en particular. Por el contrario, laSolución 3es válida para cualquier función
-en una variable, pero se requiere de más conocimientos de cálculo diferencial y de más pasos
-(Ver Tabla 4). ¡Ojo! No se debe perder de vista el objetivo del problema, están pidiendo el
-mínimo de una función, en específico def(x) =x^2. Por lo tanto, por rapidez y sencillez
-es más viable aplicar el teorema sobre el valor máximo o mínimo de una función cuadrática
-(Solución 2, Ver Tabla 3), o bien,la Solución 4(Tabla 5). Es más, se puede observar en
-la Tabla 5 que laSolución 4no requiere hacer ningún cálculo para hallar el mínimo de la
-función, la solución al problema es conceptual.
+>> Si $f(x) =ax^2 +bx+c$, donde $a=0$, entonces $f(−b/ 2 a)$ es
+
+>>> el valor máximo de $f$ si $a < 0$
+>>> el valor mínimo de $f$ si $a > 0$
+
+> **Solución 3**: Aplicar los conceptos de cálculo diferencial (cálculo de extremos locales) para encontrar el mínimo de la función.
+
+> **Solución 4**: Se sabe que para funciones del tipo $f(x) =ax^2$ el vértice (punto más altoo más bajo de una parábola) está en el origen.
+
+**Paso 3**: Decidir el curso de acción
+
+Si se elige la **Solución 1, 2** o **4** existe la posibilidad de que esa solución sólo sea válida para ese problema en particular. Por el contrario, la **Solución 3** es válida para cualquier función en una variable, pero se requiere de más conocimientos de cálculo diferencial y de más pasos (Ver Tabla 4). ¡Ojo! No se debe perder de vista el objetivo del problema, están pidiendo el mínimo de una función, en específico de $f(x) =x^2$. Por lo tanto, por rapidez y sencillez es más viable aplicar el teorema sobre el valor máximo o mínimo de una función cuadrática (**Solución 2**, Ver Tabla 3), o bien,la **Solución 4** (Tabla 5). Es más, se puede observar en la Tabla 5 que la **Solución 4** o requiere hacer ningún cálculo para hallar el mínimo de la función, la solución al problema es conceptual.
 
 Paso 4: Implementar la solución
 
