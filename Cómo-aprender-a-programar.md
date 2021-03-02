@@ -76,7 +76,7 @@ Fin Mientras
 # Aquí finaliza la estructura de ciclo de acciones Mientras.
 Fin
 # Se coloca la palabra Fin para indicar el fin del algoritmo.
-Pseudocodigo 1: Algoritmo para tomar café
+PSEUDOCÓDIGO 1: Algoritmo para tomar café
 ```
 
 Como se puede ver, por muy trivial que sea la actividad ¡A diario se está implementando o construyendo algoritmos informales! ¿Qué significa esto? Pues que continuamente el ser humano está añadiendo instrucciones (programando) a su cerebro, o bien, que utiliza instrucciones (programas) previamente añadidas para resolver problemas.
@@ -113,7 +113,7 @@ Como se comentó anteriormente, el objetivo de este escrito es presentar una est
 
 Para entender el problema (**Fase I**), primero hay que definirlo (**Paso 1** de Flogler y Leblanc), es decir, saber en qué consiste el problema, con qué información se cuenta, qué información hace falta, qué restricciones presenta, identificar qué resultados se desean obtener, examinar si existen problemas similares.
 
-El objetivo de la **Fase II* es obtener un algoritmo, es por ello que, entre más entendible quede el objetivo del problema, y más información se obtenga en la etapa anterior (**Paso 1**), hay más posibilidades de formular posibles soluciones (**Paso 2**) que permitan alcanzar el objetivo. El **Paso 3** consiste en seleccionar la mejor opción entre las posibles soluciones, para ello, se deben examinar los tiempos, conocimientos técnicos disponibles, infraestructura necesaria para llevar a cabo cada solución. En el **Paso 4** se lleva a cabo la planeación; aquí es donde se desarrolla la secuencia de pasos, de cómo se implementa la solución seleccionada. Se puede hacer uso de diagramas de flujo, o pseudocódigo para su representación. Para verificar la solución seleccionada (**Paso 5**) se puede hacer uso de pruebas de escritorio, las cuales consisten en seguir las instrucciones e ir generando tablas de datos con las variables que tiene el algoritmo. Esto permite detectar errores y omisiones.
+El objetivo de la **Fase II** es obtener un algoritmo, es por ello que, entre más entendible quede el objetivo del problema, y más información se obtenga en la etapa anterior (**Paso 1**), hay más posibilidades de formular posibles soluciones (**Paso 2**) que permitan alcanzar el objetivo. El **Paso 3** consiste en seleccionar la mejor opción entre las posibles soluciones, para ello, se deben examinar los tiempos, conocimientos técnicos disponibles, infraestructura necesaria para llevar a cabo cada solución. En el **Paso 4** se lleva a cabo la planeación; aquí es donde se desarrolla la secuencia de pasos, de cómo se implementa la solución seleccionada. Se puede hacer uso de diagramas de flujo, o pseudocódigo para su representación. Para verificar la solución seleccionada (**Paso 5**) se puede hacer uso de pruebas de escritorio, las cuales consisten en seguir las instrucciones e ir generando tablas de datos con las variables que tiene el algoritmo. Esto permite detectar errores y omisiones.
 
 Si la solución evaluada no es aceptable, entonces regresamos al **Paso 2** y seleccionamos otra de la lista. Por el contrario, si la solución es correcta, entonces se tiene un algoritmo, no obstante, seguramente más de una solución propuesta arrojará resultados satisfactorios; y por lo tanto, algoritmos diferentes. Encontrar el algoritmo óptimo está fuera del alcance de este documento.
 
@@ -199,7 +199,7 @@ Escribir "El máximo está en"
 Escribir xv
 Fin Si
 Fin
-PSEUDOCÓDIGO 4: Algoritmo Solución 2.
+                                      PSEUDOCÓDIGO 4: Algoritmo Solución 2.
 ```
 2.3.1. ¿Qué sigue?
 
