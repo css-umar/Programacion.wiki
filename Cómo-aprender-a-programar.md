@@ -43,7 +43,7 @@ La primer estructura la desarrolla cuando proyecta alguna actividad, por ejemplo
 
 La segunda estructura (selección) la desarrolla cuando debe tomar una decisión, por ejemplo, cuando tiene que escoger entre café solo, con leche entera, deslactosada o light. La última estructura es la de ciclos de acciones, y posibilita tomar café todos los días a las 8:30 a.m, es decir, ayuda repetir una o varias acciones una cantidad repetida de veces.
 
-Las estructuras mencionadas en el párrafo anterior se pueden expresar en forma de pseudocódigo (Ver Pseudocódigo 2 y 3), el cual permiten escribir de una forma estructurada las acciones de los algoritmos.
+Las estructuras mencionadas en el párrafo anterior se pueden expresar en forma de pseudocódigo (Ver PSEUDOCÓDIGO 2 y 3), el cual permiten escribir de una forma estructurada las acciones de los algoritmos.
 
 En el pseudocódigo 1 se presenta un ejemplo de cómo se pueden aplicar las estructuras básicas para generar un algoritmo que permita tomar café.
 
@@ -76,7 +76,7 @@ Fin Mientras
 # Aquí finaliza la estructura de ciclo de acciones Mientras.
 Fin
 # Se coloca la palabra Fin para indicar el fin del algoritmo.
-PSEUDOCÓDIGO 1: Algoritmo para tomar café
+                                      PSEUDOCÓDIGO 1: Algoritmo para tomar café
 ```
 
 Como se puede ver, por muy trivial que sea la actividad ¡A diario se está implementando o construyendo algoritmos informales! ¿Qué significa esto? Pues que continuamente el ser humano está añadiendo instrucciones (programando) a su cerebro, o bien, que utiliza instrucciones (programas) previamente añadidas para resolver problemas.
@@ -87,14 +87,14 @@ Acciones
 Si No
 Acciones
 Fin Si
-PSEUDOCÓDIGO 2: Estructura de selección en forma de sentencia.
+                                      PSEUDOCÓDIGO 2: Estructura de selección en forma de sentencia.
 ```
 
 ```
 Mientras <condición> Hacer
 Acciones
 Fin Mientras
-PSEUDOCÓDIGO 3: Estructura de repetición en forma de sentencia.
+                                      PSEUDOCÓDIGO 3: Estructura de repetición en forma de sentencia.
 ``` 
 ### 2.2. Algoritmos computacionales
 
@@ -171,7 +171,7 @@ Suponiendo que se desconoce la **Solución 4** (¡pero no la olvide!), y que se 
 
 Paso 5: Evaluar la solución
 
-La prueba de escritorio para laSolución 2se muestra en la Tabla 1. En dicha tabla se observa que el mínimo de la funciónf(x) =x^2 se encuentra, como es de esperarse, en el origen. Por lo tanto, la **Solución 2** es un algoritmo que permite encontrar el mínimo de una función del tipo $f(x) =ax^2$, siempre y cuando $a > 0$.
+La prueba de escritorio para la Solución 2 se muestra en la Tabla 1. En dicha tabla se observa que el mínimo de la función $f(x) =x^2$ se encuentra, como es de esperarse, en el origen. Por lo tanto, la **Solución 2** es un algoritmo que permite encontrar el mínimo de una función del tipo $f(x) =ax^2$, siempre y cuando $a > 0$.
 
 Retomando la **Solución 4**, si se hubiese escogido esa solución, no se requiere hacer cálculo alguno para obtener el mínimo de $f(x) =x^2$ porque para cualquier función cuadrática de la forma $f(x) =ax^2$ con $a > 0$ el mínimo está en el origen.
 
@@ -203,40 +203,19 @@ Fin
 ```
 2.3.1. ¿Qué sigue?
 
-Ahora toca traducir la planeación (pseudocódigo o diagrama de flujo) a un lenguaje que
-la computadora pueda interpretar, pero ¿cuál lenguaje? Un lenguaje de programación cuya
-elección depende del tipo de problema que se esté resolviendo. Existen lenguajes de pro-
-gramación enfocados al desarrollo de aplicaciones web, a base de datos, a videojuegos, al
-cálculo científico, y otros que son de propósito general.
+Ahora toca traducir la planeación (pseudocódigo o diagrama de flujo) a un lenguaje que la computadora pueda interpretar, pero ¿cuál lenguaje? Un lenguaje de programación cuya elección depende del tipo de problema que se esté resolviendo. Existen lenguajes de programación enfocados al desarrollo de aplicaciones web, a base de datos, a videojuegos, al cálculo científico, y otros que son de propósito general.
 
-En ingeniería, la mayoría de los problemas que hay que resolver involucran cálculos, por
-lo tanto, se debe optar por uno que esté enfocado al cálculo científico, por ejemplo Matlab,
-Mathematica, S-Plus, Octave, Scilab, Maxima, R, Julia, Python, Fortran, etc. La elección de
-uno u otro, dependerá en principio del capital con que se cuente; Matlab, Mathematica y
+En ingeniería, la mayoría de los problemas que hay que resolver involucran cálculos, por lo tanto, se debe optar por uno que esté enfocado al cálculo científico, por ejemplo Matlab, Mathematica, S-Plus, Octave, Scilab, Maxima, R, Julia, Python, Fortran, etc. La elección de uno u otro, dependerá en principio del capital con que se cuente; Matlab, Mathematica y S-Plus son costosos, los restantes son Software Libre^2 por lo que resultan una buena opción para la docencia porque el alumno puede hacer uso de él sin tener que pagar.
 
-
-S-Plus son costosos, los restantes son Software Libre^2 por lo que resultan una buena opción
-para la docencia porque el alumno puede hacer uso de él sin tener que pagar.
-
-Otra ventaja que presentan algunos de estos Software Libres es que se pueden trabajar en la
-nube, como es el caso de Octave^3 , R^4 , Python^5 y Scilab^6.
-
-La mejor elección es aquella que se adapte a las necesidades para resolver el problema.
+Otra ventaja que presentan algunos de estos Software Libres es que se pueden trabajar en la nube, como es el caso de Octave^3 , R^4 , Python^5 y Scilab^6. La mejor elección es aquella que se adapte a las necesidades para resolver el problema.
 
 ## 3. Conclusiones
 
-La metodología propuesta permite, desde un inicio, enfocarse en la comprensión del proble-
-ma, no en el código. Además, fomenta la creatividad para generar alternativas de solución;
-promueve el pensamiento analítico cuando se escoge la solución más viable al problema.
-Asimismo, ayuda a adquirir buenos hábitos de resolución de problemas.
+La metodología propuesta permite, desde un inicio, enfocarse en la comprensión del problema, no en el código. Además, fomenta la creatividad para generar alternativas de solución; promueve el pensamiento analítico cuando se escoge la solución más viable al problema. Asimismo, ayuda a adquirir buenos hábitos de resolución de problemas.
 
-Es importante que la materia de Programación se imparta en el primer año de la carrera,
-porque aprender a programar es aprender a pensar, a analizar, a estructurar ideas. Habilidades
-que serán útiles al alumno en las demás materias, y que posiblemente le permitirán ahorrar
-tiempo y frustraciones.
+Es importante que la materia de Programación se imparta en el primer año de la carrera, porque aprender a programar es aprender a pensar, a analizar, a estructurar ideas. Habilidades que serán útiles al alumno en las demás materias, y que posiblemente le permitirán ahorrar tiempo y frustraciones.
 
-Básicamente la idea es convertir este método en un hábito cada vez que se vaya, no solamente
-a programar, si no a resolver un problema de cualquier otra materia.
+Básicamente la idea es convertir este método en un hábito cada vez que se vaya, no solamente a programar, si no a resolver un problema de cualquier otra materia.
 
 (^23) Significa libertad de usar, estudiar, distribuir y mejorar.
 4 https://octave-online.net/
@@ -251,7 +230,15 @@ El primer 10 % de la tarea requiere el
 el 10 % que queda.
 Ley 90/
 ```
+
 ## 4. Anexo: Tablas
+
+<table class="egt">
+  <caption>Título de la tabla</caption>
+  <tr><th scope="col">Cabecera 1</th><th>Cabecera 2</th><th>Cabecera 3</th><th>Cabecera 4</th></tr>
+  <tr><th>Celda 1,1</th><td>Celda 1,2</td><td>Celda 1,3</td><td>Celda 1,4</td></tr>
+  <tr><th>Celda 2,1</th><td>Celda 2,2</td><td>Celda 2,3</td><td>Celda 2,4</td></tr>
+</table>
 
 ```
 Tabla 1: Prueba de escritorio para la Solución 2.
