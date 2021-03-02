@@ -22,7 +22,7 @@ Comprender cómo cerrar la brecha entre cierta información inicial y la informa
 
 ## 2. ¿Cómo podemos aprender a programar?
 
-Para aprender a programar se debe estar consciente que esta actividad consta, fundamentalmente, de las siguientes fases: i) entender el problema; ii) construir o implementar un algoritmo para resolver el problema; iii) traducir el algoritmo a un lenguaje de programación de computadora, para que ésta ejecute las instrucciones.
+Para aprender a programar debemos estar conscientes que esta actividad consta, entre otras <a id="footnote-1-ref" href="#footnote-1">[1]</a>., de las siguientes fases: i) entender el problema; ii) construir o implementar un algoritmo para resolver el problema; iii) traducir el algoritmo a un lenguaje de programación de computadora, para que ésta ejecute las instrucciones.
 
 Es preciso recalcar que no se le puede dar indicaciones a la computadora, sin tener claros los pasos a seguir para resolver el problema. Por lo tanto, para programar, primero es necesario entender el problema para generar las ideas que permitan construir o implementar el algoritmo adecuado. Afortunadamente, el ser humano en su día a día implementa o construye algoritmos, sólo que por la cotidianidad no es consciente de ello.
 
@@ -117,7 +117,7 @@ El objetivo de la **Fase II** es obtener un algoritmo, es por ello que, entre m�
 
 Si la solución evaluada no es aceptable, entonces regresamos al **Paso 2** y seleccionamos otra de la lista. Por el contrario, si la solución es correcta, entonces se tiene un algoritmo, no obstante, seguramente más de una solución propuesta arrojará resultados satisfactorios; y por lo tanto, algoritmos diferentes. Encontrar el algoritmo óptimo está fuera del alcance de este documento.
 
-A continuación se presenta un ejemplo sencillo para aplicar los cinco pasos <a id="footnote-1-ref" href="#footnote-1">[1]</a>..
+A continuación se presenta un ejemplo sencillo para aplicar los cinco pasos <a id="footnote-2-ref" href="#footnote-2">[2]</a>.
 
 Se desea encontrar el mínimo de la función $f(x) =x^2$ para cuando $− 5 \leq x \leq 5$.
 
@@ -279,9 +279,11 @@ Ley 90/
 
 ## Notas
 <p id="footnote-1">
-   1. Aquí se están simplificando cada uno de los pasos. Para mayor detalle de las acciones y técnicas que invo-
-lucra cada paso se recomienda consultar H.S. Fogler y S.E. LeBlanc, Strategies for Creative Problem Solving,
-Prentice-Hall, Englewood Cliffs, NJ, 1994. <a href="#footnote-1-ref">&#8617;</a> 
+   1. La programación es sólo una etapa del proceso de desarrollo de un programa informático.<a href="#footnote-1-ref">&#8617;</a> 
+</p>
+
+<p id="footnote-2">
+   2. Aquí se están simplificando cada uno de los pasos. Para mayor detalle de las acciones y técnicas que involucra cada paso se recomienda consultar H.S. Fogler y S.E. LeBlanc, Strategies for Creative Problem Solving, Prentice-Hall, Englewood Cliffs, NJ, 1994.<a href="#footnote-2-ref">&#8617;</a> 
 </p>
 
 
