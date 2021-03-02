@@ -45,7 +45,7 @@ La segunda estructura (selección) la desarrolla cuando debe tomar una decisión
 
 Las estructuras mencionadas en el párrafo anterior se pueden expresar en forma de pseudocódigo (Ver PSEUDOCÓDIGO 2 y 3), el cual permiten escribir de una forma estructurada las acciones de los algoritmos.
 
-En el pseudocódigo 1 se presenta un ejemplo de cómo se pueden aplicar las estructuras básicas para generar un algoritmo que permita tomar café.
+En el PSEUDOCÓDIGO 1 se presenta un ejemplo de cómo se pueden aplicar las estructuras básicas para generar un algoritmo que permita tomar café.
 
 ```
 El símbolo de numeral (#) indica que es un comentario que ayuda a entender el algoritmo.
@@ -155,6 +155,7 @@ Las ideas van a depender, tanto del conocimiento técnico del programador, como 
 >> Si $f(x) =ax^2 +bx+c$, donde $a=0$, entonces $f(−b/ 2 a)$ es
 
 >>> el valor máximo de $f$ si $a < 0$
+
 >>> el valor mínimo de $f$ si $a > 0$
 
 > **Solución 3**: Aplicar los conceptos de cálculo diferencial (cálculo de extremos locales) para encontrar el mínimo de la función.
