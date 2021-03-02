@@ -247,19 +247,12 @@ Ley 90/
   <tr><th> Escribir $x_v$        </th><td>         </td><td>  </td><td>  </td><td>      </td><td>         </td><td>0                      </td></tr>
 </table>
 
-```
-Tabla 1: Prueba de escritorio para la Solución 2.
-Instrucción Condición a b xv f(xv) Pantalla
-Leer a 1
-Leer b 0
-a > 0 sí
-xv=− 2 ba 0
-f(xv) 0
-Escribir “El mínimo def(x)es” El mínimo def(x)es
-Escribirf(xv) 0
-Escribir “El mínimo está en” El mínimo está en
-Escribirxv 0
-```
+
+<table class="egt">
+  <tr><td>Tiempo $t(s)$</td> <td>$15$</td><td>20</td><td>22</td></tr>
+  <tr><td>Velocidad $v(m/s)$</td><td>365</td><td>520</td><td>600</td></tr>
+</table>
+
 ```
 Tabla 2: Pasos para implementar laSolución 1.
 Paso 1: Evaluarf(x) =x^2 en cada uno de los elementos del intervalo− 5 ≤x≤ 5.
