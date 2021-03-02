@@ -167,25 +167,18 @@ Si se elige la **Solución 1, 2** o **4** existe la posibilidad de que esa soluc
 
 Paso 4: Implementar la solución
 
-Suponiendo que se desconoce laSolución 4(¡pero no la olvide!), y que se optó por laSolu-
-ción 2; los pasos para implementar esta solución están en el Pseudocódigo 4 y en forma de
-diagrama de flujo en la Figura 1 respectivamente.
+Suponiendo que se desconoce la **Solución 4** (¡pero no la olvide!), y que se optó por la **Solución 2**; los pasos para implementar esta solución están en el Pseudocódigo 4 y en forma de diagrama de flujo en la Figura 1 respectivamente.
 
 Paso 5: Evaluar la solución
 
-La prueba de escritorio para laSolución 2se muestra en la Tabla 1. En dicha tabla se observa
-que el mínimo de la funciónf(x) =x^2 se encuentra, como es de esperarse, en el origen. Por
-lo tanto, laSolución 2es un algoritmo que permite encontrar el mínimo de una función del
-tipof(x) =ax^2 , siempre y cuandoa > 0.
+La prueba de escritorio para laSolución 2se muestra en la Tabla 1. En dicha tabla se observa que el mínimo de la funciónf(x) =x^2 se encuentra, como es de esperarse, en el origen. Por lo tanto, la **Solución 2** es un algoritmo que permite encontrar el mínimo de una función del tipo $f(x) =ax^2$, siempre y cuando $a > 0$.
 
-Retomando laSolución 4, si se hubiese escogido esa solución, no se requiere hacer cálculo
-alguno para obtener el mínimo def(x) =x^2 porque para cualquier función cuadrática de la
-formaf(x) =ax^2 cona > 0 el mínimo está en el origen.
+Retomando la **Solución 4**, si se hubiese escogido esa solución, no se requiere hacer cálculo alguno para obtener el mínimo de $f(x) =x^2$ porque para cualquier función cuadrática de la forma $f(x) =ax^2$ con $a > 0$ el mínimo está en el origen.
 
 
 Figura 1: Diagrama de flujo de la Solución 2.
 
-
+```
 Algoritmo Solución 2
 Inicio
 Leer a
@@ -206,9 +199,7 @@ Escribir "El máximo está en"
 Escribir xv
 Fin Si
 Fin
-
-```
-Pseudocodigo 4: Algoritmo Solución 2.
+PSEUDOCÓDIGO 4: Algoritmo Solución 2.
 ```
 2.3.1. ¿Qué sigue?
 
