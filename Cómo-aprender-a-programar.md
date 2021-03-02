@@ -274,10 +274,10 @@ Ley 90/
   <tr><td>(b):</td><td>Si $f^{''}(x)<0$ la función tienen un máximo en $M(x_i,f(x_i))$</td></tr>
 </table>
 
-```
-Tabla 5: Pasos para implementar laSolución 4.
-```
-Paso 1: El vértice para ecuaciones cuadráticas de la formaf(x) =ax^2 cona > 0 está en el origen.
+<table class="egt">
+  <caption>Tabla 5: Paso para implementar la Solución 4.</caption>
+  <tr><td>Paso 1</td><td>El vértice para ecuaciones cuadráticas de la forma $f(x)=ax^2$ con $a>0$ están en el origen.</td></tr>
+</table>
 
 
 ## Referencias
