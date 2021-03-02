@@ -136,13 +136,6 @@ Para definir cuál es la situación actual y poder visualizar el objetivo del pr
 >>> + Aplicar el teorema sobre el valor máximo o mínimo de una función cuadrática[3].
 
 
-<p id="footnote-1">
-   1. Aquí se están simplificando cada uno de los pasos. Para mayor detalle de las acciones y técnicas que invo-
-lucra cada paso se recomienda consultar H.S. Fogler y S.E. LeBlanc, Strategies for Creative Problem Solving,
-Prentice-Hall, Englewood Cliffs, NJ, 1994. <a href="#footnote-1-ref">&#8617;</a> 
-</p>
-
-
 **¿Cuál es el objetivo?** Es importante que el objetivo del problema quede exento de ambigüedades.
 
 El objetivo es encontrar el valor mínimo que toma en específico la función cuadrática $f(x)= x^2$ en el intervalo $− 5 \leq x \leq 5$.
@@ -282,6 +275,14 @@ Ley 90/
   <caption>Tabla 5: Paso para implementar la Solución 4.</caption>
   <tr><td>Paso 1</td><td>El vértice para ecuaciones cuadráticas de la forma $f(x)=ax^2$ con $a>0$ están en el origen.</td></tr>
 </table>
+
+
+## Notas
+<p id="footnote-1">
+   1. Aquí se están simplificando cada uno de los pasos. Para mayor detalle de las acciones y técnicas que invo-
+lucra cada paso se recomienda consultar H.S. Fogler y S.E. LeBlanc, Strategies for Creative Problem Solving,
+Prentice-Hall, Englewood Cliffs, NJ, 1994. <a href="#footnote-1-ref">&#8617;</a> 
+</p>
 
 
 ## Referencias
