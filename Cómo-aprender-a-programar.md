@@ -204,7 +204,7 @@ Ahora toca traducir la planeación (pseudocódigo o diagrama de flujo) a un leng
 
 En ingeniería, la mayoría de los problemas que hay que resolver involucran cálculos, por lo tanto, se debe optar por uno que esté enfocado al cálculo científico, por ejemplo Matlab, Mathematica, S-Plus, Octave, Scilab, Maxima, R, Julia, Python, Fortran, etc. La elección de uno u otro, dependerá en principio del capital con que se cuente; Matlab, Mathematica y S-Plus son costosos, los restantes son Software Libre<a id="footnote-3-ref" href="#footnote-3">[3]</a> por lo que resultan una buena opción para la docencia porque el alumno puede hacer uso de él sin tener que pagar.
 
-Otra ventaja que presentan algunos de estos Software Libres es que se pueden trabajar en la nube, como es el caso de Octave<a id="footnote-3-ref" href="#footnote-3">[3]</a>, R<a id="footnote-4-ref" href="#footnote-4">[4]</a> , Python<a id="footnote-5-ref" href="#footnote-5">[5]</a> y Scilab<a id="footnote-6-ref" href="#footnote-6">[6]</a>. La mejor elección es aquella que se adapte a las necesidades para resolver el problema.
+Otra ventaja que presentan algunos de estos Software Libres es que se pueden trabajar en la nube, como es el caso de Octave<a id="footnote-4-ref" href="#footnote-4">[4]</a>, R<a id="footnote-5-ref" href="#footnote-5">[5]</a> , Python<a id="footnote-6-ref" href="#footnote-6">[6]</a> y Scilab<a id="footnote-7-ref" href="#footnote-7">[7]</a>. La mejor elección es aquella que se adapte a las necesidades para resolver el problema.
 
 ## 3. Conclusiones
 
