@@ -202,9 +202,9 @@ Fin
 
 Ahora toca traducir la planeación (pseudocódigo o diagrama de flujo) a un lenguaje que la computadora pueda interpretar, pero ¿cuál lenguaje? Un lenguaje de programación cuya elección depende del tipo de problema que se esté resolviendo. Existen lenguajes de programación enfocados al desarrollo de aplicaciones web, a base de datos, a videojuegos, al cálculo científico, y otros que son de propósito general.
 
-En ingeniería, la mayoría de los problemas que hay que resolver involucran cálculos, por lo tanto, se debe optar por uno que esté enfocado al cálculo científico, por ejemplo Matlab, Mathematica, S-Plus, Octave, Scilab, Maxima, R, Julia, Python, Fortran, etc. La elección de uno u otro, dependerá en principio del capital con que se cuente; Matlab, Mathematica y S-Plus son costosos, los restantes son Software Libre^2 por lo que resultan una buena opción para la docencia porque el alumno puede hacer uso de él sin tener que pagar.
+En ingeniería, la mayoría de los problemas que hay que resolver involucran cálculos, por lo tanto, se debe optar por uno que esté enfocado al cálculo científico, por ejemplo Matlab, Mathematica, S-Plus, Octave, Scilab, Maxima, R, Julia, Python, Fortran, etc. La elección de uno u otro, dependerá en principio del capital con que se cuente; Matlab, Mathematica y S-Plus son costosos, los restantes son Software Libre<a id="footnote-3-ref" href="#footnote-3">[3]</a> por lo que resultan una buena opción para la docencia porque el alumno puede hacer uso de él sin tener que pagar.
 
-Otra ventaja que presentan algunos de estos Software Libres es que se pueden trabajar en la nube, como es el caso de Octave^3 , R^4 , Python^5 y Scilab^6. La mejor elección es aquella que se adapte a las necesidades para resolver el problema.
+Otra ventaja que presentan algunos de estos Software Libres es que se pueden trabajar en la nube, como es el caso de Octave<a id="footnote-3-ref" href="#footnote-3">[3]</a>, R<a id="footnote-4-ref" href="#footnote-4">[4]</a> , Python<a id="footnote-5-ref" href="#footnote-5">[5]</a> y Scilab<a id="footnote-6-ref" href="#footnote-6">[6]</a>. La mejor elección es aquella que se adapte a las necesidades para resolver el problema.
 
 ## 3. Conclusiones
 
@@ -213,12 +213,6 @@ La metodología propuesta permite, desde un inicio, enfocarse en la comprensión
 Es importante que la materia de Programación se imparta en el primer año de la carrera, porque aprender a programar es aprender a pensar, a analizar, a estructurar ideas. Habilidades que serán útiles al alumno en las demás materias, y que posiblemente le permitirán ahorrar tiempo y frustraciones.
 
 Básicamente la idea es convertir este método en un hábito cada vez que se vaya, no solamente a programar, si no a resolver un problema de cualquier otra materia.
-
-(^23) Significa libertad de usar, estudiar, distribuir y mejorar.
-4 https://octave-online.net/
-5 https://rstudio.cloud/
-6 colab.research.google.com
-https://cloud.scilab.in/
 
 
 ```
@@ -286,6 +280,25 @@ Ley 90/
    2. Aquí se están simplificando cada uno de los pasos. Para mayor detalle de las acciones y técnicas que involucra cada paso se recomienda consultar H.S. Fogler y S.E. LeBlanc, Strategies for Creative Problem Solving, Prentice-Hall, Englewood Cliffs, NJ, 1994.<a href="#footnote-2-ref">&#8617;</a> 
 </p>
 
+<p id="footnote-3">
+   3. Significa libertad de usar, estudiar, distribuir y mejorar.<a href="#footnote-3-ref">&#8617;</a> 
+</p>
+
+<p id="footnote-4">
+   4. https://octave-online.net/<a href="#footnote-4-ref">&#8617;</a> 
+</p>
+
+<p id="footnote-5">
+   5. https://rstudio.cloud/<a href="#footnote-5-ref">&#8617;</a> 
+</p>
+
+<p id="footnote-6">
+   6. colab.research.google.com <a href="#footnote-6-ref">&#8617;</a> 
+</p>
+
+<p id="footnote-7">
+   7. https://cloud.scilab.in/ <a href="#footnote-7-ref">&#8617;</a> 
+</p>
 
 ## Referencias
 
