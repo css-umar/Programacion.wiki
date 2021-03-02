@@ -117,7 +117,7 @@ El objetivo de la **Fase II** es obtener un algoritmo, es por ello que, entre m�
 
 Si la solución evaluada no es aceptable, entonces regresamos al **Paso 2** y seleccionamos otra de la lista. Por el contrario, si la solución es correcta, entonces se tiene un algoritmo, no obstante, seguramente más de una solución propuesta arrojará resultados satisfactorios; y por lo tanto, algoritmos diferentes. Encontrar el algoritmo óptimo está fuera del alcance de este documento.
 
-A continuación se presenta un ejemplo sencillo para aplicar los cinco pasos^1.
+A continuación se presenta un ejemplo sencillo para aplicar los cinco pasos <a id="footnote-1-ref" href="#footnote-1">[1]</a>..
 
 Se desea encontrar el mínimo de la función $f(x) =x^2$ para cuando $− 5 \leq x \leq 5$.
 
@@ -135,9 +135,12 @@ Para definir cuál es la situación actual y poder visualizar el objetivo del pr
 >> + Algoritmos: Verificar si ya existen algoritmos para resolver problemas de este tipo.
 >>> + Aplicar el teorema sobre el valor máximo o mínimo de una función cuadrática[3].
 
-(^1) Aquí se están simplificando cada uno de los pasos. Para mayor detalle de las acciones y técnicas que invo-
+
+<p id="footnote-1">
+   1. Aquí se están simplificando cada uno de los pasos. Para mayor detalle de las acciones y técnicas que invo-
 lucra cada paso se recomienda consultar H.S. Fogler y S.E. LeBlanc, Strategies for Creative Problem Solving,
-Prentice-Hall, Englewood Cliffs, NJ, 1994
+Prentice-Hall, Englewood Cliffs, NJ, 1994. <a href="#footnote-1-ref">&#8617;</a> 
+</p>
 
 
 **¿Cuál es el objetivo?** Es importante que el objetivo del problema quede exento de ambigüedades.
