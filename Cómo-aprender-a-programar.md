@@ -302,8 +302,7 @@ Ley 90/
 
 ## Referencias
 
-[1] Efraın Soto Apolinar.Diccionario Ilustrado de Conceptos Matemáticos. México: [http://www.](http://www.)
-aprendematematicas. org. mx, 2011.
+[1] Efraın Soto Apolinar.Diccionario Ilustrado de Conceptos Matemáticos. México: [http://www.aprendematematicas.org.mx](http://www.aprendematematicas.org.mx), 2011.
 
 [2] Omar Iván Trejos Buriticá.Lógica de Programación. Ediciones de la U, 2017.ISBN:
 9789587627206.
