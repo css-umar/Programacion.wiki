@@ -269,7 +269,7 @@ La fórmula general para resolver ecuaciones del tipo `$aX^2+bX + c$` <a href="h
 es:
 
 `$$x = \dfrac{-b\pm\sqrt{b^2-4ac}}{2a}$$`
-$$<a href="https://www.codecogs.com/eqnedit.php?latex=x&space;=&space;\dfrac{-b\pm\sqrt{b^2-4ac}}{2a}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?x&space;=&space;\dfrac{-b\pm\sqrt{b^2-4ac}}{2a}" title="x = \dfrac{-b\pm\sqrt{b^2-4ac}}{2a}" /></a>$$
+<a href="https://www.codecogs.com/eqnedit.php?latex=x&space;=&space;\dfrac{-b\pm\sqrt{b^2-4ac}}{2a}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?x&space;=&space;\dfrac{-b\pm\sqrt{b^2-4ac}}{2a}" title="x = \dfrac{-b\pm\sqrt{b^2-4ac}}{2a}" /></a>
 
 Consulte [Overleaf](https://es.overleaf.com/learn/latex/Mathematical_expressions) para mayores detalles de cómo editar expresiones matemáticas.
 
