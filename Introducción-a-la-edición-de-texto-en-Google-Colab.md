@@ -290,6 +290,11 @@ muestra las reacciones químicas
 $$\mathrm{H_2O\rightleftarrows H_2 + \frac{1}{2}O_2}$$
 $$\mathrm{CH_4 + 2\,O_2\rightarrow CO_2 + 2\,H_2O}$$
 
+<a href="https://www.codecogs.com/eqnedit.php?latex=\mathrm{H_2O\rightleftarrows&space;H_2&space;&plus;&space;\frac{1}{2}O_2}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\mathrm{H_2O\rightleftarrows&space;H_2&space;&plus;&space;\frac{1}{2}O_2}" title="\mathrm{H_2O\rightleftarrows H_2 + \frac{1}{2}O_2}" /></a>
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\mathrm{CH_4&space;&plus;&space;2\,O_2\rightarrow&space;CO_2&space;&plus;&space;2\,H_2O}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\mathrm{CH_4&space;&plus;&space;2\,O_2\rightarrow&space;CO_2&space;&plus;&space;2\,H_2O}" title="\mathrm{CH_4 + 2\,O_2\rightarrow CO_2 + 2\,H_2O}" /></a>
+
+
 También funciona en modo linea, por ejemplo, la fórmula del agua es $\mathrm{H_2O}$.
 
 ## Edición de tablas
