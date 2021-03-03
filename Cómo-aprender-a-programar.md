@@ -304,13 +304,11 @@ Ley 90/
 
 [1] Efraın Soto Apolinar.Diccionario Ilustrado de Conceptos Matemáticos. México: [http://www.aprendematematicas.org.mx](http://www.aprendematematicas.org.mx), 2011.
 
-[2] Omar Iván Trejos Buriticá.Lógica de Programación. Ediciones de la U, 2017.ISBN:
+[2] Omar Iván Trejos Buriticá. Lógica de Programación. Ediciones de la U, 2017.ISBN:
 9789587627206.
 
-[3] Jeffery A Cole y col.Álgebra y Trigonometrıa con Geometrıa Analıtica. Cengage Lear-
-ning Editores, 2011.
+[3] Jeffery A Cole y col.Álgebra y Trigonometría con Geometría Analítica. Cengage Learning Editores, 2011.
 
-[4] H.Scott Fogler y Steven E. LeBlanc.Strategies for Creative Problem Solving. Prentice-
-Hall, 1994.ISBN: 9780130082794.
+[4] H.Scott Fogler y Steven E. Le Blanc. Strategies for Creative Problem Solving. Prentice Hall, 1994.ISBN: 9780130082794.
 
 
